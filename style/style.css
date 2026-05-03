@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Tahoma;
+}
+
+/* Start Of Demo */
+.box {
+    background-color: #eee;
+    margin: 40px auto;
+    width: 800px;
+    height: 300px;
+    position: relative;
+}
+
+.box::after,
+.box::before {
+    content: "";
+    background-color: #ddd;
+    position: absolute;
+}
+
+.box::before {
+    width: 4px;
+    height: 100%;
+    left: 50%;
+    margin-left: -2px;
+}
+
+.box::after {
+    height: 4px;
+    width: 100%;
+    top: 50%;
+    margin-top: -2px;
+}
+
+.box .item {
+    background-color: red;
+    width: 200px;
+    height: 100px;
+    z-index: 2;
+}
+/* End Of Demo */
+
+/* Centering with position: absolute + negative margin */
+/* .box .item {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin-left: -100px;
+    margin-top: -50px;
+} */
+
+/* Centering with position: absolute + Transform */
+/* .box .item {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+} */
+
+/* Centering with Flexbox */
+/* .box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+/* Centering with CSS Grid */
+.box {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    /* place-items: center; */
+}
